@@ -1,0 +1,4 @@
+telethon==1.38.0
+aiogram==3.17.0
+segno==1.5.2
+PySocks==1.7.1

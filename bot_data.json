@@ -1,0 +1,287 @@
+{
+    "users": {
+        "6897371200": {
+            "balance": 0.0,
+            "lang": "ru",
+            "requisites": {
+                "ton": "asdfsadfsadfsdafsad",
+                "stars": "",
+                "usdt": "",
+                "card": "",
+                "btc": ""
+            },
+            "deals": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                8
+            ],
+            "username": "obidny",
+            "balances": {
+                "ton": 0.0,
+                "stars": 0.0,
+                "usdt": 0.0,
+                "card": 0.0,
+                "btc": 0.0
+            },
+            "total_deals": 0,
+            "success_deals": 1
+        },
+        "8458105109": {
+            "balance": 102.0,
+            "lang": "ru",
+            "requisites": {
+                "ton": "",
+                "stars": "",
+                "usdt": "",
+                "card": "",
+                "btc": ""
+            },
+            "deals": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+            ],
+            "username": "Swaroffski",
+            "balances": {
+                "ton": 5.4,
+                "stars": 0.0,
+                "usdt": 0.0,
+                "card": 0.0,
+                "btc": 0.0
+            },
+            "total_deals": 0,
+            "success_deals": 3
+        },
+        "893927497": {
+            "balances": {
+                "ton": 0.0,
+                "stars": 0.0,
+                "usdt": 0.0,
+                "card": 650.0,
+                "btc": 0.0
+            },
+            "lang": "ru",
+            "requisites": {
+                "ton": "",
+                "stars": "",
+                "usdt": "",
+                "card": "",
+                "btc": ""
+            },
+            "deals": [
+                6,
+                7,
+                9,
+                10
+            ],
+            "username": "AstraISuport",
+            "total_deals": 0,
+            "success_deals": 3
+        },
+        "7248752745": {
+            "balances": {
+                "ton": 0.0,
+                "stars": 0.0,
+                "usdt": 0.0,
+                "card": 0.0,
+                "btc": 0.0
+            },
+            "lang": "ru",
+            "requisites": {
+                "ton": "",
+                "stars": "",
+                "usdt": "",
+                "card": "",
+                "btc": ""
+            },
+            "deals": [
+                9,
+                10,
+                11,
+                12
+            ],
+            "username": "An1luckk",
+            "total_deals": 0,
+            "success_deals": 1
+        },
+        "6904892054": {
+            "balances": {
+                "ton": 0.0,
+                "stars": 0.0,
+                "usdt": 0.0,
+                "card": 0.0,
+                "btc": 0.0
+            },
+            "lang": "ru",
+            "requisites": {
+                "ton": "UQDsfTNUkxq1_s9tYjYGJ2GDTGQV9Ra7iPcjdOWbyS8koYXV",
+                "stars": "@meti3",
+                "usdt": "UQDsfTNUkxq1_s9tYjYGJ2GDTGQV9Ra7iPcjdOWbyS8koYXV",
+                "card": "",
+                "btc": ""
+            },
+            "deals": [
+                11,
+                12
+            ],
+            "username": "Melti3",
+            "total_deals": 0,
+            "success_deals": 0
+        }
+    },
+    "deals": {
+        "1": {
+            "id": 1,
+            "buyer_id": 6897371200,
+            "seller_id": 8458105109,
+            "payment_method": "ton",
+            "description": "swaroffski",
+            "status": "waiting_for_payment",
+            "paid_by": null
+        },
+        "2": {
+            "id": 2,
+            "buyer_id": 6897371200,
+            "seller_id": 8458105109,
+            "payment_method": "ton",
+            "description": "dsasfdasdfasdf",
+            "status": "paid",
+            "paid_by": 6897371200
+        },
+        "3": {
+            "id": 3,
+            "buyer_id": 6897371200,
+            "seller_id": 8458105109,
+            "payment_method": "ton",
+            "amount": 2.0,
+            "description": "sdf;lkdsfa;lk",
+            "status": "completed",
+            "paid_by": 6897371200,
+            "confirmed_by": 8458105109
+        },
+        "4": {
+            "id": 4,
+            "buyer_id": 6897371200,
+            "seller_id": 8458105109,
+            "payment_method": "ton",
+            "amount": 2.0,
+            "description": "ghjlf.adsa",
+            "status": "completed",
+            "paid_by": 6897371200,
+            "confirmed_by": 8458105109,
+            "created_at": 7289.4810895
+        },
+        "5": {
+            "id": 5,
+            "buyer_id": 6897371200,
+            "seller_id": 8458105109,
+            "payment_method": "stars",
+            "amount": 111.0,
+            "description": "asdsad",
+            "status": "waiting_for_payment",
+            "paid_by": null,
+            "confirmed_by": null,
+            "created_at": 7438.1304835
+        },
+        "6": {
+            "id": 6,
+            "buyer_id": 893927497,
+            "seller_id": 8458105109,
+            "payment_method": "ton",
+            "amount": 0.4,
+            "description": "Продажа нфт",
+            "status": "goods_received",
+            "paid_by": 893927497,
+            "shipped_by": 8458105109,
+            "received_by": 893927497,
+            "created_at": "2026-04-15T15:22:51.970009"
+        },
+        "7": {
+            "id": 7,
+            "buyer_id": 893927497,
+            "seller_id": 8458105109,
+            "payment_method": "ton",
+            "amount": 3.0,
+            "description": "herkiloosssa",
+            "status": "completed",
+            "paid_by": 893927497,
+            "shipped_by": 8458105109,
+            "received_by": 893927497,
+            "created_at": "2026-04-15T15:37:29.467108"
+        },
+        "8": {
+            "id": 8,
+            "buyer_id": 8458105109,
+            "seller_id": 6897371200,
+            "payment_method": "ton",
+            "amount": 100.0,
+            "description": "gjkh",
+            "status": "payment_confirmed",
+            "paid_by": 8458105109,
+            "shipped_by": null,
+            "received_by": null,
+            "created_at": "2026-04-15T15:40:24.515885"
+        },
+        "9": {
+            "id": 9,
+            "buyer_id": 893927497,
+            "seller_id": 7248752745,
+            "payment_method": "stars",
+            "amount": 150.0,
+            "description": "Продаю нфт 13",
+            "status": "shipped",
+            "paid_by": 893927497,
+            "shipped_by": 7248752745,
+            "received_by": null,
+            "created_at": "2026-04-15T16:15:11.244131"
+        },
+        "10": {
+            "id": 10,
+            "buyer_id": 7248752745,
+            "seller_id": 893927497,
+            "payment_method": "card",
+            "amount": 650.0,
+            "description": "Продаю татааововл",
+            "status": "completed",
+            "paid_by": 7248752745,
+            "shipped_by": 893927497,
+            "received_by": 7248752745,
+            "created_at": "2026-04-15T16:16:59.812272"
+        },
+        "11": {
+            "id": 11,
+            "buyer_id": 6904892054,
+            "seller_id": 7248752745,
+            "payment_method": "ton",
+            "amount": 100.0,
+            "description": "Покупаю нфт",
+            "status": "waiting_payment",
+            "paid_by": null,
+            "shipped_by": null,
+            "received_by": null,
+            "created_at": "2026-04-15T17:16:24.742473"
+        },
+        "12": {
+            "id": 12,
+            "buyer_id": 7248752745,
+            "seller_id": 6904892054,
+            "payment_method": "stars",
+            "amount": 150.0,
+            "description": "Bendhsudjjd",
+            "status": "payment_confirmed",
+            "paid_by": 7248752745,
+            "shipped_by": null,
+            "received_by": null,
+            "created_at": "2026-04-15T17:49:28.237405"
+        }
+    },
+    "deal_counter": 13
+}
